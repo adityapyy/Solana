@@ -1,0 +1,39 @@
+{
+  "expo": {
+    "name": "Flaro",
+    "slug": "flaro",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "backgroundColor": "#EEEDFE"
+    },
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.flaro.app"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#4F3FD4"
+      },
+      "package": "com.flaro.app"
+    },
+    "plugins": [
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Flaro needs camera access to scan your notes and create flashcards"
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Flaro needs photo access so you can import existing notes"
+        }
+      ],
+      "expo-notifications"
+    ]
+  }
+}
